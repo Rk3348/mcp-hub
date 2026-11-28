@@ -1,0 +1,6 @@
+{
+  "name": "AgriConnect Government Portal",
+  "description": "Official Government of India digital portal for agricultural market linkage and price discovery under Ministry of Agriculture & Farmers Welfare",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
