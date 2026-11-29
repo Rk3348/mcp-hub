@@ -48,7 +48,7 @@ export const DevicePreviewFrame: React.FC<DevicePreviewFrameProps> = ({
             <span className="w-2 h-2 rounded-full bg-[#c6df62]"></span>
             <span className="font-bold text-white tracking-wide flex items-center gap-1.5">
               <Sparkles className="w-3.5 h-3.5 text-[#ffdcc5]" />
-              SIH26132 • MCP Hub Presentation Showcase
+              MCP Hub Presentation Showcase
             </span>
           </div>
 
