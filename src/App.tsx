@@ -46,7 +46,7 @@ import { AvatarManagerModal } from './components/AvatarManagerModal';
 const DEFAULT_FARMER_AVATAR = 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80';
 
 export default function App() {
-  const [showPresentationToolbar] = useState(
+    const showPresentationToolbar = false;(
     () => new URLSearchParams(window.location.search).get('demo') === '1'
   );
   const [role, setRole] = useState<UserRole>('farmer');
